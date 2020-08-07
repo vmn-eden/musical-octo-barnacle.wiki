@@ -1,10 +1,12 @@
-Meow
+### pageName
+This value helps us understand where the user is in the experience when an action is performed.
 
-|hi|hi|hi|
-|---|---|---|
-|hi|hi|hi|
-|hi|hi|hi|
-|hi|hi|hi|
+#### Values
+Example: _episodes detail screen_
 
-* meow
-* * meow
+View specification here
+
+#### Mapping
+|Contract|
+|---|
+|`navigationEvent.activator`|
